@@ -1,0 +1,5 @@
+# Netlify reads this when the site is linked to GitHub.
+# Every push to main is published; every pull request gets its own preview link.
+[build]
+  command = "sh build.sh"
+  publish = "dist"

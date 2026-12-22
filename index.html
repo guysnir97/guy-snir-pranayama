@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="rust">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>גיא שניר · פראניאמה ונשימה</title>
+  <meta name="description" content="פראניאמה עם גיא שניר: שיעורים קבוצתיים אונליין, שיעורים אישיים וקורסי העמקה למורים ולמתרגלים.">
+  <meta name="theme-color" content="#fdfaf5">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&family=Noto+Serif+Hebrew:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/hero-phone.webp" media="(max-width: 700px)">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <!-- Link preview when the site is shared (WhatsApp, Instagram, Facebook).
+       After the domain is set, change og:image and og:url to the full address, e.g. https://guysnir.co.il/img/og.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="גיא שניר · פראניאמה ונשימה">
+  <meta property="og:description" content="גוף, נפש ומיינד, והנשימה שמחברת ביניהם. שיעורים קבוצתיים אונליין, שיעורים אישיים ומפגשי העמקה.">
+  <meta property="og:image" content="img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="גיא שניר בתרגול נשימה">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">דילוג לתוכן</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="גיא שניר, לעמוד הבית" data-i18n-attr="aria-label:brandHome">
+        <svg class="brand-logo" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 4.5V8"/><path d="M27 19v-6a5 5 0 0 1 10 0v6"/><path d="M23 19.5h18"/><path d="M26 19.5 23.5 45M38 19.5 40.5 45"/><path d="M25.4 28h6M34.5 28h4.1M24.6 36.5h14.8"/><path d="M9 54 20.5 45.5h9l6-3.5 8 3 11.5 9"/><path d="M33 48.5l9 2"/><path d="M3 58c3.5-2.2 6.5-2.2 10 0s6.5 2.2 10 0 6.5-2.2 10 0 6.5 2.2 10 0 6.5-2.2 10 0 6.5 2.2 8 1"/><path d="M18.5 9.5 14 8M18.5 15H11M18.5 20.5 14 22M45.5 9.5 50 8M45.5 15H53M45.5 20.5 50 22"/></svg>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="name">גיא שניר</span>
+          <span class="brand-tag" data-i18n="tagline">יוגה · פראניאמה · נשימה מודעת</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="ניווט ראשי" data-i18n-attr="aria-label:navMain">
+        <ul>
+          <li><a href="#what" data-i18n="navWhat">פראניאמה</a></li>
+          <li><a href="#options" data-i18n="navOptions">דרכים לתרגל</a></li>
+          <li><a href="#faq" data-i18n="navFaq">שאלות</a></li>
+          <li><a href="#contact" data-i18n="navContact">יצירת קשר</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" lang="en" aria-label="Switch to English">EN</button>
+        <a class="social-link" href="https://www.instagram.com/guy_snir14" target="_blank" rel="noopener noreferrer" aria-label="אינסטגרם" data-i18n-attr="aria-label:instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="פתיחת תפריט">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero: the breathing photo with the headline -->
+    <section class="hero">
+      <picture>
+        <source media="(max-width: 700px)" type="image/webp" srcset="img/hero-phone.webp">
+        <source media="(max-width: 700px)" srcset="img/hero-phone.jpg">
+        <source media="(max-width: 1200px)" type="image/webp" srcset="img/hero-tablet.webp">
+        <source media="(max-width: 1200px)" srcset="img/hero-tablet.jpg">
+        <source type="image/webp" srcset="img/hero.webp">
+        <img src="img/hero.jpg" width="1920" height="1200" fetchpriority="high"
+             alt="גיא יושב בעיניים עצומות, יד ימין על האף, בתרגול נשימה לסירוגין" data-i18n-attr="alt:heroAlt">
+      </picture>
+      <div class="hero-content">
+        <div class="wrap">
+          <div class="hero-text">
+            <h1 data-i18n="heroTitle">גוף&nbsp;·&nbsp;נפש&nbsp;·&nbsp;מיינד.<br>והנשימה שמחברת ביניהם.</h1>
+            <a class="btn btn-primary hero-cta" href="#options" data-i18n="heroCta">בואו נתחיל</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Pranayama: the breath as three moments.
+         Four layouts to compare (preview with ?poem=cycle|venn|orbit|wave); the unchosen ones get removed. -->
+    <section class="section arch bg-tone-1" id="what" data-poem="cycle" aria-label="פראניאמה" data-i18n-attr="aria-label:whatLabel">
+
+      <!-- cycle: three circles in a row -->
+      <div class="wrap breath poem-v v-cycle reveal">
+        <h2 class="section-title" data-i18n="cyTitle">נשימה אחת, שלושה רגעים</h2>
+        <p class="cy-lead" data-i18n="cyLead">בכל נשימה יש שלושה רגעים, ובכל אחד מהם אפשר לחזור הביתה, אל עצמך.</p>
+        <ol class="cy-steps">
+          <li><span class="cy-circle" data-i18n="inhale">שאיפה</span><span class="cy-text" data-i18n="invNotice">הזמנה לשים לב</span></li>
+          <li><span class="cy-circle" data-i18n="hold">עצירה</span><span class="cy-text" data-i18n="onlyMoment">נשאר רק הרגע הזה</span></li>
+          <li><span class="cy-circle" data-i18n="exhale">נשיפה</span><span class="cy-text" data-i18n="invLetGo">הזמנה להרפות</span></li>
+        </ol>
+        <p class="cy-end" data-i18n="breathEnd">ומתוך השקט נבנים לאט <strong>איזון, רכות וחופש.</strong></p>
+      </div>
+
+      <!-- venn: body, soul and mind overlap, and the breath sits where they meet -->
+      <div class="wrap breath poem-v v-venn reveal">
+        <h2 class="section-title" data-i18n="vnTitle">הכול נפגש בנשימה</h2>
+        <div class="vn" role="img" aria-label="שלושה עיגולים חופפים: גוף, נפש ומיינד. במרכז, איפה שהם נפגשים: נשימה." data-i18n-attr="aria-label:vnAlt">
+          <span class="vn-c vn-body" data-i18n="body">גוף</span>
+          <span class="vn-c vn-soul" data-i18n="soul">נפש</span>
+          <span class="vn-c vn-mind" data-i18n="mind">מיינד</span>
+          <span class="vn-center" data-i18n="breath">נשימה</span>
+        </div>
+        <ul class="chips">
+          <li data-i18n="chipIn"><em>שאיפה</em> הזמנה לשים לב</li>
+          <li data-i18n="chipHold"><em>עצירה</em> רק הרגע הזה</li>
+          <li data-i18n="chipOut"><em>נשיפה</em> הזמנה להרפות</li>
+        </ul>
+        <p class="cy-end" data-i18n="breathEnd">ומתוך השקט נבנים לאט <strong>איזון, רכות וחופש.</strong></p>
+      </div>
+
+      <!-- orbit: the three moments around one circle, a light travels around it -->
+      <div class="wrap breath poem-v v-orbit reveal">
+        <h2 class="section-title" data-i18n="obTitle">מעגל שתמיד אפשר לחזור אליו</h2>
+        <p class="cy-lead" data-i18n="obLead">שאיפה, עצירה, נשיפה. ושוב.</p>
+        <div class="ob">
+          <span class="ob-ring" aria-hidden="true"></span>
+          <span class="ob-dot" aria-hidden="true"></span>
+          <span class="ob-center" data-i18n="obCenter">הרגע<br>הזה</span>
+          <ol class="ob-nodes">
+            <li class="ob-in"><span class="cy-circle" data-i18n="inhale">שאיפה</span><span class="cy-text" data-i18n="obNotice">לשים לב</span></li>
+            <li class="ob-hold"><span class="cy-circle" data-i18n="hold">עצירה</span><span class="cy-text" data-i18n="obBe">להיות</span></li>
+            <li class="ob-out"><span class="cy-circle" data-i18n="exhale">נשיפה</span><span class="cy-text" data-i18n="obLetGo">להרפות</span></li>
+          </ol>
+        </div>
+        <p class="cy-end" data-i18n="breathEnd">ומתוך השקט נבנים לאט <strong>איזון, רכות וחופש.</strong></p>
+      </div>
+
+      <!-- wave: the breath rises, rests at the top, and comes back down, like a wave to the shore -->
+      <div class="wrap breath poem-v v-wave reveal">
+        <h2 class="section-title" data-i18n="wvTitle">עולה, נעצרת, ויורדת</h2>
+        <p class="cy-lead" data-i18n="wvLead">כמו גל שמגיע אל החוף: הנשימה עולה, נעצרת לרגע, ושבה למקומה.</p>
+        <svg class="wv-svg" viewBox="0 0 900 250" aria-hidden="true">
+          <path class="wv-path" d="M890 220C780 220 700 60 600 60H300C200 60 120 220 10 220"/>
+          <g class="wv-node"><circle cx="741" cy="140" r="52"/><text x="741" y="150" data-i18n="exhale">שאיפה</text></g>
+          <g class="wv-node wv-top"><circle cx="450" cy="60" r="52"/><text x="450" y="70" data-i18n="hold">עצירה</text></g>
+          <g class="wv-node"><circle cx="159" cy="140" r="52"/><text x="159" y="150" data-i18n="inhale">נשיפה</text></g>
+        </svg>
+        <ol class="wv-caps">
+          <li data-i18n="capIn"><em>שאיפה</em>הזמנה לשים לב</li>
+          <li data-i18n="capHold"><em>עצירה</em>נשאר רק הרגע הזה</li>
+          <li data-i18n="capOut"><em>נשיפה</em>הזמנה להרפות</li>
+        </ol>
+        <p class="cy-end" data-i18n="breathEnd">ומתוך השקט נבנים לאט <strong>איזון, רכות וחופש.</strong></p>
+      </div>
+    </section>
+
+    <!-- 3. Three ways to practise (scrolling cards) -->
+    <section class="section arch bg-tone-2" id="options" aria-labelledby="options-title" data-row>
+      <div class="wrap">
+        <div class="row-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="optEyebrow">דרכים לתרגל</span>
+            <h2 class="section-title" id="options-title" data-i18n="optTitle">איך מתרגלים איתי</h2>
+          </div>
+          <div class="row-nav">
+            <button type="button" data-prev aria-label="הכרטיס הקודם" data-i18n-attr="aria-label:prevCard">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
+            <button type="button" data-next aria-label="הכרטיס הבא" data-i18n-attr="aria-label:nextCard">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="card-row reveal" role="list">
+          <article class="option-card" role="listitem">
+            <div class="card-photo"><picture><source type="image/webp" srcset="img/p1.webp"><img src="img/p1.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="גיא יושב בתנוחת לוטוס ומחייך, מול קשת לבנה" data-i18n-attr="alt:c1Alt" class="pos-top"></picture></div>
+            <div class="card-body">
+              <span class="num">01</span>
+              <h3 data-i18n="c1Title">שיעורים קבוצתיים אונליין</h3>
+              <p data-i18n="c1Text">תרגול קבוצתי מהבית, בתוך קהילה קטנה של אנשים שנושמים יחד. בתוך הקבוצה אני בונה לכל אחד את התרגול שלו, בקצב שלו. מרחב קבוע לחזור אליו, שבוע אחרי שבוע.</p>
+              <a class="btn btn-primary" href="https://wa.me/972543983443?text=היי%20גיא,%20אשמח%20להצטרף%20לשיעורים%20הקבוצתיים" data-i18n-href="c1Msg" target="_blank" rel="noopener noreferrer" data-i18n="c1Btn">אני רוצה להצטרף</a>
+            </div>
+          </article>
+          <article class="option-card" role="listitem">
+            <div class="card-photo"><picture><source type="image/webp" srcset="img/p2.webp"><img src="img/p2.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="גיא בפרופיל, עיניים עצומות, בתרגול נשימה" data-i18n-attr="alt:c2Alt" class="pos-face"></picture></div>
+            <div class="card-body">
+              <span class="num">02</span>
+              <h3 data-i18n="c2Title">שיעור אישי</h3>
+              <p data-i18n="c2Text">אחד על אחד, רק אנחנו. בודקים יחד איפה הנשימה שלך נמצאת היום, ובונים תרגול שמתאים בדיוק לגוף שלך, לקצב שלך ולמה שאת או אתה צריכים עכשיו. מקום לשאול, לנסות ולהבין לעומק.</p>
+              <a class="btn btn-primary" href="https://wa.me/972543983443?text=היי%20גיא,%20אשמח%20לתאם%20שיעור%20אישי" data-i18n-href="c2Msg" target="_blank" rel="noopener noreferrer" data-i18n="c2Btn">לתיאום שיעור</a>
+            </div>
+          </article>
+          <article class="option-card" role="listitem">
+            <div class="card-photo"><picture><source type="image/webp" srcset="img/p3.webp"><img src="img/p3.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="גיא יושב בעיניים עצומות, ידיים צמודות מול החזה" data-i18n-attr="alt:c3Alt" class="pos-face"></picture></div>
+            <div class="card-body">
+              <span class="num">03</span>
+              <h3 data-i18n="c3Title">מפגשי העמקה</h3>
+              <p data-i18n="c3Text">למורים ולמתרגלים שרוצים לחקור לעומק ובאופן רציף. מפגש אחרי מפגש נכנסים לטכניקות ולהבנה שמאחוריהן, ויוצאים עם תרגול אישי וחזק משלכם.</p>
+              <ul class="details">
+                <li data-i18n="c3Week">שבוע: 5 מפגשים, 5 שעות</li>
+                <li data-i18n="c3TwoWeeks">שבועיים: 10 מפגשים, 10 שעות</li>
+              </ul>
+              <a class="btn btn-primary" href="https://wa.me/972543983443?text=היי%20גיא,%20אשמח%20לשמוע%20על%20מפגשי%20ההעמקה" data-i18n-href="c3Msg" target="_blank" rel="noopener noreferrer" data-i18n="c3Btn">לפרטים על ההעמקה</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. A little about me -->
+    <section class="section arch bg-cream" aria-labelledby="me-title">
+      <div class="wrap split">
+        <div class="split-photo reveal">
+          <picture><source type="image/webp" srcset="img/about.webp"><img src="img/about.jpg" width="800" height="1072" loading="lazy" decoding="async" alt="גיא יושב ברגליים משוכלות וצוחק" data-i18n-attr="alt:aboutAlt"></picture>
+        </div>
+        <div class="split-text reveal">
+          <span class="eyebrow" data-i18n="aboutEyebrow">קצת עליי</span>
+          <h2 class="section-title" id="me-title" data-i18n="aboutTitle">המקום שתמיד אפשר לחזור אליו</h2>
+          <p data-i18n="aboutPath">כבר חמש שנים אני הולך בדרך היוגה ומתרגל אשטנגה מסורתית.</p>
+          <p data-i18n="aboutP1">בשבילי הנשימה היא המקום שתמיד אפשר לחזור אליו. לא צריך להגיע לשום תנוחה. יושבים, נושמים ושמים לב למה שקורה.</p>
+          <p data-i18n="aboutP2">יש ימים שהראש רץ ויש ימים שהוא שקט, ואני יושב גם וגם. ולאט לאט הוא כבר לא מנהל אותי.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Questions and answers (native details/summary: works without JavaScript) -->
+    <section class="section arch bg-beige" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq">
+        <div class="center reveal">
+          <span class="eyebrow" data-i18n="faqEyebrow">שאלות ותשובות</span>
+          <h2 class="section-title" id="faq-title" data-i18n="faqTitle">לפני שמתחילים</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary><span data-i18n="q1">מה היתרונות של פראניאמה? למה אני צריך את זה בכלל?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p data-i18n="a1">הנשימה היא הדרך הכי ישירה שיש לנו להשפיע על איך שאנחנו מרגישים. מתרגלים רבים מספרים שתרגול קבוע עוזר להם להירגע, להוריד לחץ, לישון טוב יותר, להתרכז ולהרגיש יותר אנרגיה ובהירות. ומעבר לזה, הוא מלמד לעצור, לשים לב ולחזור לעצמך, גם ברגעים העמוסים.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="q2">מה ההבדל בין פראניאמה למדיטציה?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p data-i18n="a2">פראניאמה היא השער למדיטציה. הנשימה היא המפתח: היא מכינה את הגוף ומרגיעה את המיינד, כך שקל יותר להיות נוכחים ומודעים. אחרי תרגול נשימה, לשבת בשקט נעשה טבעי הרבה יותר.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="q3">צריך ניסיון ביוגה או בנשימה?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p data-i18n="a3">לא. מתחילים מהבסיס: איך לשבת בנוח ואיך לשים לב לנשימה. מי שכבר מתרגל ימצא מקום להעמיק.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="q4">מה צריך כדי לתרגל מהבית?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p data-i18n="a4">מקום שקט, כרית או כיסא שנוח לשבת עליהם, ומחשב או טלפון לשיעור האונליין. זה הכול.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="q5">מתי השיעורים וכמה זמן הם נמשכים?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p data-i18n="a5">המועדים מתעדכנים בקבוצה השקטה בוואטסאפ. אפשר גם פשוט לכתוב לי ולשאול.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="q6">מה ההבדל בין שלוש הדרכים לתרגל?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p data-i18n="a6">בשיעור הקבוצתי מתרגלים יחד, כל אחד מהבית שלו. השיעור האישי הוא אחד על אחד, מותאם בדיוק לך. מפגשי ההעמקה הם רצף של שבוע (5 מפגשים) או שבועיים (10 מפגשים), למי שרוצה לצאת עם תרגול אישי וחזק משלו.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="q7">כמה זה עולה?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p data-i18n="a7">זה תלוי בדרך שבוחרים. כתבו לי בוואטסאפ ואשלח את כל הפרטים.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span data-i18n="q8">יש מצבים שבהם צריך להתאים את התרגול?</span><svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p data-i18n="a8">כן. בהיריון, עם לחץ דם גבוה, או עם בעיות לב או ריאות, ספרו לי לפני שמתחילים ונתאים את התרגול. התרגול לא מחליף טיפול רפואי.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section class="section arch bg-cream" id="contact" aria-labelledby="contact-title">
+      <div class="wrap center">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="contactEyebrow">יצירת קשר</span>
+          <h2 class="section-title" id="contact-title" data-i18n="contactTitle">בואו נדבר</h2>
+          <p data-i18n="contactText">הכי פשוט בוואטסאפ. אפשר גם להצטרף לקבוצה השקטה, שבה אני מעדכן על שיעורים.</p>
+        </div>
+        <div class="contact-grid reveal">
+          <a class="contact-card" href="https://wa.me/972543983443?text=היי%20גיא,%20אשמח%20לשמוע%20על%20התרגול" data-i18n-href="contactMsg" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            <strong data-i18n="whatsapp">וואטסאפ</strong>
+            <span data-i18n="phone">054-398-3443</span>
+          </a>
+          <a class="contact-card" href="https://chat.whatsapp.com/GabtId10UOa4sCD0oABht9?mode=gi_t" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 13.6c2.9.1 5 2 5 4.9"/></svg>
+            <strong data-i18n="group">הקבוצה השקטה</strong>
+            <span class="he" data-i18n="groupText">עדכונים על שיעורים בלבד</span>
+          </a>
+          <a class="contact-card" href="mailto:guy.snir97@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+            <strong data-i18n="email">אימייל</strong>
+            <span>guy.snir97@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand" data-i18n="footerBrand">גיא שניר · פראניאמה</span>
+      <nav aria-label="קישורים בתחתית העמוד" data-i18n-attr="aria-label:navFooter">
+        <a href="#main" data-i18n="toTop">למעלה</a>
+        <a href="https://wa.me/972543983443" target="_blank" rel="noopener noreferrer" data-i18n="whatsapp">וואטסאפ</a>
+        <a href="mailto:guy.snir97@gmail.com" data-i18n="email">אימייל</a>
+        <a href="https://www.instagram.com/guy_snir14" target="_blank" rel="noopener noreferrer" data-i18n="instagram">אינסטגרם</a>
+      </nav>
+      <span>© <span id="year">2026</span> <span data-i18n="name">גיא שניר</span></span>
+    </div>
+  </footer>
+
+  <p class="sr-only" id="lang-status" aria-live="polite"></p>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
